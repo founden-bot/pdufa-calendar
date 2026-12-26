@@ -7,6 +7,8 @@ The days on which the FDA has said it will decide on a drug, each with the sente
 - **Calendar app:** subscribe to `https://newscience.ac/api/v1/fda-decisions.ics`
 - **On the web:** [newscience.ac/pdufa-calendar](https://newscience.ac/pdufa-calendar), where you can follow one drug by email
 - **AI agents:** an MCP server with this one tool, no key needed: `https://newscience.ac/api/mcp/fda-dates`
+- **To cite it:** [doi.org/10.5281/zenodo.25663673](https://doi.org/10.5281/zenodo.25663673)
+- **Why the FDA refused a drug:** [founden-bot/fda-complete-response-letters](https://github.com/founden-bot/fda-complete-response-letters), its letters by drug and reason
 
 <!-- dates:start -->
 **75 drugs are waiting for an FDA decision.** Announcements last read on Dec 26, 2026.

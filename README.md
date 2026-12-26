@@ -229,3 +229,19 @@ The list is [CC BY 4.0](LICENSE): use it for anything and name NewScience (https
 - [Clinical trial results expected in 2027](https://github.com/founden-bot/expected-trial-results-2027), by quarter, each with the company's own sentence
 - [Who presents when at the J.P. Morgan Healthcare Conference 2027](https://github.com/founden-bot/jpm-healthcare-conference-2027), with a calendar file
 - [Biotech catalyst calendar 2027](https://newscience.ac/biotech-catalyst-calendar): FDA dates and expected results together, by company
+
+## Apache Parquet Direct Load & Q1 2027 Biotech Catalyst Bundle
+
+Load the Apache Parquet snapshot directly in Python (`pandas` / `pyarrow` / `duckdb`):
+
+```python
+import pandas as pd
+df = pd.read_parquet("https://raw.githubusercontent.com/founden-bot/pdufa-calendar/main/data/fda_pdufa_calendar.parquet")
+print(len(df), df.columns.tolist())
+```
+
+- **Full 6-Table Q1 2027 Biotech Parquet + CSV Bundle (Zenodo DOI):** https://doi.org/10.5281/zenodo.25669826
+- **J.P. Morgan Healthcare Conference 2027 Schedule (98 presenting companies, Jan 11 to 14, 2027):** https://newscience.ac/jpm-healthcare-conference-2027?utm_source=github&utm_medium=readme&utm_campaign=pdufa-calendar
+- **Biotech Catalyst Calendar 2027 (218 companies, 399 events):** https://newscience.ac/biotech-catalyst-calendar?utm_source=github&utm_medium=readme&utm_campaign=pdufa-calendar
+- **Weekly Primary-Source Biotech Briefing (Substack):** https://newscienceac.substack.com
+- **Same-day change alerts, all 731 drug dossiers & API keys:** https://newscience.ac/pricing?utm_source=github&utm_medium=readme&utm_campaign=pdufa-calendar

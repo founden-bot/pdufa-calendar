@@ -217,3 +217,12 @@ Open an issue with a link to the company's announcement.
 ## Licence
 
 The list is [CC BY 4.0](LICENSE): use it for anything and name NewScience (https://newscience.ac/pdufa-calendar) as the source. The quoted sentences belong to the companies that wrote them. This is not investment or medical advice.
+## Companion Open Datasets and Live Alerts (NewScience)
+
+- **Announced Clinical Trial Readouts (306 results, 169 drugs):** [newscience.ac/outcomes](https://newscience.ac/outcomes?utm_source=github&utm_medium=repo) | [GitHub](https://github.com/founden-bot/clinical-trial-readouts) | [Zenodo DOI 10.5281/zenodo.25668741](https://doi.org/10.5281/zenodo.25668741)
+- **AI-Designed Drugs Primary-Source Attribution (38 of 141 AI-designed):** [newscience.ac/ai-designed-drugs](https://newscience.ac/ai-designed-drugs?utm_source=github&utm_medium=repo) | [GitHub](https://github.com/founden-bot/ai-designed-drugs-clinical-evidence)
+- **FDA PDUFA Decision Calendar (82 waiting, 26 decided):** [newscience.ac/pdufa-calendar](https://newscience.ac/pdufa-calendar?utm_source=github&utm_medium=repo) | [GitHub](https://github.com/founden-bot/pdufa-calendar)
+- **FDA Complete Response Letters (339 applications, 454 letters):** [newscience.ac/complete-response-letters](https://newscience.ac/complete-response-letters?utm_source=github&utm_medium=repo) | [GitHub](https://github.com/founden-bot/fda-complete-response-letters)
+- **After the Paper (what happened after landmark drug and AI-bio papers):** [newscience.ac/after-the-paper](https://newscience.ac/after-the-paper?utm_source=github&utm_medium=repo)
+- **Free weekly email alerts (up to 5 drugs or FDA dates):** click **Follow by email** on any page. For same-day alerts, full 8-dataset CSV/JSON downloads, sourced dossiers on all 731 drugs, and API keys/webhooks, see [Researcher Pro ($49/mo) and Institutional Feed ($299/mo)](https://newscience.ac/pricing?utm_source=github&utm_medium=repo).
+- **MCP Server (11 read-only tools, no API key required):** `https://newscience.ac/api/mcp`

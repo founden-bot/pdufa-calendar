@@ -6,7 +6,7 @@ The days on which the FDA has said it will decide on a drug, each with the sente
 - **JSON:** [`data/fda-decision-dates.json`](data/fda-decision-dates.json), or live at `https://newscience.ac/api/v1/fda-decisions`
 - **Calendar app:** subscribe to `https://newscience.ac/api/v1/fda-decisions.ics`
 - **On the web:** [newscience.ac/pdufa-calendar](https://newscience.ac/pdufa-calendar), where you can follow one drug by email
-- **AI agents:** the tool `get_fda_decision_dates` on the MCP server at `https://newscience.ac/api/mcp`
+- **AI agents:** an MCP server with this one tool, no key needed: `https://newscience.ac/api/mcp/fda-dates`
 
 <!-- dates:start -->
 **75 drugs are waiting for an FDA decision.** Announcements last read on Dec 26, 2026.

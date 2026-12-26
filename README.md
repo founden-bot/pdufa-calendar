@@ -226,3 +226,6 @@ The list is [CC BY 4.0](LICENSE): use it for anything and name NewScience (https
 - **After the Paper (what happened after landmark drug and AI-bio papers):** [newscience.ac/after-the-paper](https://newscience.ac/after-the-paper?utm_source=github&utm_medium=repo)
 - **Free weekly email alerts (up to 5 drugs or FDA dates):** click **Follow by email** on any page. For same-day alerts, full 8-dataset CSV/JSON downloads, sourced dossiers on all 731 drugs, and API keys/webhooks, see [Researcher Pro ($49/mo) and Institutional Feed ($299/mo)](https://newscience.ac/pricing?utm_source=github&utm_medium=repo).
 - **MCP Server (11 read-only tools, no API key required):** `https://newscience.ac/api/mcp`
+- [Clinical trial results expected in 2027](https://github.com/founden-bot/expected-trial-results-2027), by quarter, each with the company's own sentence
+- [Who presents when at the J.P. Morgan Healthcare Conference 2027](https://github.com/founden-bot/jpm-healthcare-conference-2027), with a calendar file
+- [Biotech catalyst calendar 2027](https://newscience.ac/biotech-catalyst-calendar): FDA dates and expected results together, by company

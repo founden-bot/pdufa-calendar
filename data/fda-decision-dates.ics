@@ -1,0 +1,879 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NewScience//FDA decision dates//EN
+X-WR-CALNAME:FDA decision dates
+BEGIN:VEVENT
+UID:molgramostim-molbreevi@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261122
+DTEND;VALUE=DATE:20261123
+SUMMARY:FDA decision due: Molbreevi (molgramostim)\, Savara
+DESCRIPTION:For autoimmune pulmonary alveolar proteinosis\, a rare diseas
+ e that clogs the lungs. "Savara Inc. (Nasdaq: SVRA)\, a clinical-stage bi
+ opharmaceutical company focused on rare respiratory diseases\, today anno
+ unced that the U.S. Food and Drug Administration (FDA) has communicated t
+ hat it will not meet the Prescription Drug User Fee Act (PDUFA) target ac
+ tion date of November 22\, 2026 for the Company’s molgramostim inhalati
+ on solution (molgramostim) Biologics License Application (BLA) for the tr
+ eatment of autoimmune PAP." https://finviz.com/news/425757/savara-informe
+ d-that-fda-will-not-take-action-on-the-molgramostim-bla-for-autoimmune-pu
+ lmonary-alveolar-proteinosis-autoimmune-pap-by-the-pdufa-date
+URL:https://newscience.ac/pdufa-calendar/molgramostim-molbreevi
+END:VEVENT
+BEGIN:VEVENT
+UID:bezuclastinib-nonadvanced-sm@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:FDA decision due: bezuclastinib\, Cogent Biosciences
+DESCRIPTION:For non-advanced systemic mastocytosis\, a rare blood disease
+ . "Based on this update\, Cogent expects that its Prescription Drug User 
+ Fee Act (PDUFA) target action date of December 30\, 2026 will be extended
+ ." https://www.biospace.com/press-releases/cogent-biosciences-announces-f
+ da-update-on-ongoing-review-of-bezuclastinib-nda-for-nonadvanced-systemic
+ -mastocytosis-patients
+URL:https://newscience.ac/pdufa-calendar/bezuclastinib-nonadvanced-sm
+END:VEVENT
+BEGIN:VEVENT
+UID:sl1009-dichloroacetate@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:FDA decision due: SL1009 (dichloroacetate)\, Saol Therapeutics
+DESCRIPTION:For pyruvate dehydrogenase complex deficiency\, a rare diseas
+ e of energy metabolism in children. "The FDA acknowledged the resubmissio
+ n as complete\, classified it as Class 2\, and set a Prescription Drug Us
+ er Fee Act (PDUFA) target action date of Dec. 30\, 2026." https://www.bio
+ space.com/press-releases/saol-therapeutics-announces-the-acceptance-of-re
+ submission-of-sl1009-dca-by-the-fda-with-pdufa-date-of-dec-30-2026
+URL:https://newscience.ac/pdufa-calendar/sl1009-dichloroacetate
+END:VEVENT
+BEGIN:VEVENT
+UID:anktiva-papillary@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:FDA decision due: Anktiva (nogapendekin alfa inbakicept)\, Immuni
+ tyBio
+DESCRIPTION:For BCG-unresponsive bladder cancer with papillary-only tumor
+ s. "The FDA assigned a PDUFA target action date of January 6\, 2027." htt
+ ps://immunitybio.com/immunitybio-announces-fda-acceptance-of-supplemental
+ -bla-for-anktiva-plus-bcg-in-bcg-unresponsive-non-muscle-invasive-bladder
+ -cancer-with-papillary-disease-pdufa-date-set-for-january-6-2027/
+URL:https://newscience.ac/pdufa-calendar/anktiva-papillary
+END:VEVENT
+BEGIN:VEVENT
+UID:satralizumab-enspryng-mogad@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:FDA decision due: Enspryng (satralizumab)\, Roche
+DESCRIPTION:For MOGAD\, a rare autoimmune disease of the brain\, optic ne
+ rves and spinal cord. "The FDA is expected to make a decision on approval
+  in MOGAD by 10 January 2027." https://www.roche.com/media/releases/med-c
+ or-2026-09-10
+URL:https://newscience.ac/pdufa-calendar/satralizumab-enspryng-mogad
+END:VEVENT
+BEGIN:VEVENT
+UID:zeleciment-rostudirsen@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:FDA decision due: zeleciment rostudirsen\, Dyne Therapeutics
+DESCRIPTION:For Duchenne muscular dystrophy in boys with an exon 51 skipp
+ ing mutation. "The FDA has granted the BLA Priority Review and assigned a
+  Prescription Drug User Fee Act (PDUFA) target action date of January 21\
+ , 2027." https://www.biospace.com/press-releases/dyne-therapeutics-announ
+ ces-u-s-fda-acceptance-of-biologics-license-application-bla-for-z-rostudi
+ rsen-in-exon-51-duchenne-muscular-dystrophy-dmd
+URL:https://newscience.ac/pdufa-calendar/zeleciment-rostudirsen
+END:VEVENT
+BEGIN:VEVENT
+UID:amikacin-arikayce@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:FDA decision due: Arikayce (amikacin liposome inhalation suspensi
+ on)\, Insmed
+DESCRIPTION:For Mycobacterium avium complex (MAC) lung infection\, as par
+ t of a combination antibiotic regimen. "The FDA granted Priority Review t
+ o the sNDA and set a target action date of January 28\, 2027\, under the 
+ Prescription Drug User Fee Act (PDUFA)." https://investor.insmed.com/2026
+ -10-29-Insmed-Reports-Third-Quarter-2026-Financial-Results-and-Provides-B
+ usiness-Update
+URL:https://newscience.ac/pdufa-calendar/amikacin-arikayce
+END:VEVENT
+BEGIN:VEVENT
+UID:ulixacaltamide@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:FDA decision due: ulixacaltamide\, Praxis Precision Medicines
+DESCRIPTION:For essential tremor in adults. "Ulixacaltamide HCl NDA conti
+ nues to progress as expected with a January 29\, 2027 action date." https
+ ://www.biospace.com/press-releases/praxis-precision-medicines-provides-re
+ gulatory-and-clinical-update
+URL:https://newscience.ac/pdufa-calendar/ulixacaltamide
+END:VEVENT
+BEGIN:VEVENT
+UID:leniolisib-joenja-children@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:FDA decision due: Joenja (leniolisib)\, Pharming Group
+DESCRIPTION:For APDS\, a rare immune disorder\, in children aged 4 and ol
+ der weighing 13 kg to under 27 kg. "The application has been granted Prio
+ rity Review and assigned a Prescription Drug User Fee Act (PDUFA) target 
+ action date of January 30\, 2027." https://www.biospace.com/press-release
+ s/pharming-announces-u-s-fda-acceptance-and-priority-review-of-snda-for-l
+ ower-doses-of-joenja-to-treat-children-with-apds
+URL:https://newscience.ac/pdufa-calendar/leniolisib-joenja-children
+END:VEVENT
+BEGIN:VEVENT
+UID:mitapivat@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:FDA decision due: mitapivat\, Agios Pharmaceuticals
+DESCRIPTION:For sickle cell disease\, an inherited blood disorder. "The P
+ DUFA goal date for this sNDA\, which was submitted under the FDA’s acce
+ lerated approval pathway and granted Priority Review\, is now February 1\
+ , 2027." https://www.biospace.com/press-releases/agios-announces-new-pduf
+ a-goal-date-of-february-1-2027-for-mitapivat-sickle-cell-disease-snda-com
+ pany-is-launch-ready-and-in-labeling-discussions-with-fda
+URL:https://newscience.ac/pdufa-calendar/mitapivat
+END:VEVENT
+BEGIN:VEVENT
+UID:lenacapavir@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:FDA decision due: Yeztugo (lenacapavir)\, Gilead Sciences
+DESCRIPTION:For HIV prevention (PrEP) as a once-weekly pill. "The FDA has
+  assigned a Prescription Drug User Fee Act (PDUFA) action date of Februar
+ y 2\, 2027." https://www.gilead.com/news/news-details/2026/u-s--fda-accep
+ ts-gileads-application-for-investigational-once-weekly-oral-yeztugo-poten
+ tially-the-first-long-acting-pill-for-hiv-prevention
+URL:https://newscience.ac/pdufa-calendar/lenacapavir
+END:VEVENT
+BEGIN:VEVENT
+UID:infigratinib@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:FDA decision due: infigratinib\, BridgeBio Pharma
+DESCRIPTION:For achondroplasia\, the most common form of dwarfism\, in ch
+ ildren. "The FDA has assigned a Prescription Drug User Fee Act (PDUFA) ta
+ rget action date of February 4\, 2027\, and BridgeBio is prepared to laun
+ ch oral infigratinib upon approval." https://www.biospace.com/press-relea
+ ses/bridgebio-announces-fda-acceptance-and-priority-review-of-nda-for-ora
+ l-infigratinib-for-children-with-achondroplasia
+URL:https://newscience.ac/pdufa-calendar/infigratinib
+END:VEVENT
+BEGIN:VEVENT
+UID:avutometinib-defactinib-blister-pack@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:FDA decision due: Avmapki Fakzynja Co-Pack (avutometinib and defa
+ ctinib)\, Verastem Oncology
+DESCRIPTION:For KRAS-mutated recurrent low-grade serous ovarian cancer. "
+ granting it Priority Review with an FDA decision by February 7\, 2027" ht
+ tps://www.biospace.com/press-releases/verastem-oncology-reports-third-qua
+ rter-2026-financial-results-and-highlights-recent-business-updates
+URL:https://newscience.ac/pdufa-calendar/avutometinib-defactinib-blister-
+ pack
+END:VEVENT
+BEGIN:VEVENT
+UID:mosunetuzumab-lunsumio-lymphoma@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:FDA decision due: Lunsumio Velo (mosunetuzumab)\, Roche
+DESCRIPTION:For relapsed or refractory large B-cell lymphoma. "The FDA is
+  expected to make a decision on approval by 9 February 2027." https://www
+ .roche.com/media/releases/med-cor-2026-06-18
+URL:https://newscience.ac/pdufa-calendar/mosunetuzumab-lunsumio-lymphoma
+END:VEVENT
+BEGIN:VEVENT
+UID:roflumilast-zoryve-infants@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270224
+SUMMARY:FDA decision due: Zoryve (roflumilast)\, Arcutis Biotherapeutics
+DESCRIPTION:For mild to moderate atopic dermatitis in infants down to 3 m
+ onths. "The FDA has set a PDUFA target action date of February 23\, 2027.
+ " https://www.biospace.com/press-releases/fda-accepts-supplemental-new-dr
+ ug-application-for-arcutis-zoryve-roflumilast-cream-0-05-for-the-treatmen
+ t-of-mild-to-moderate-atopic-dermatitis-in-infants-down-to-3-months
+URL:https://newscience.ac/pdufa-calendar/roflumilast-zoryve-infants
+END:VEVENT
+BEGIN:VEVENT
+UID:zipalertinib@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:FDA decision due: zipalertinib\, Cullinan Therapeutics
+DESCRIPTION:For EGFR exon 20 insertion lung cancer after platinum chemoth
+ erapy. "The Prescription Drug User Fee Act (PDUFA) target action date is 
+ February 27\, 2027." https://www.biospace.com/press-releases/u-s-food-and
+ -drug-administration-accepts-new-drug-application-for-zipalertinib-for-th
+ e-treatment-of-locally-advanced-or-metastatic-non-small-cell-lung-cancer-
+ with-egfr-exon-20-insertion-mutations
+URL:https://newscience.ac/pdufa-calendar/zipalertinib
+END:VEVENT
+BEGIN:VEVENT
+UID:ad109@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:FDA decision due: AD109\, Apnimed
+DESCRIPTION:For obstructive sleep apnea in adults. "Apnimed's NDA for AD1
+ 09 was assigned a PDUFA target action date of February 28\, 2027." https:
+ //www.biospace.com/press-releases/apnimed-announces-fda-acceptance-of-new
+ -drug-application-for-ad109-an-investigational-oral-pill-to-treat-adults-
+ with-obstructive-sleep-apnea-osa
+URL:https://newscience.ac/pdufa-calendar/ad109
+END:VEVENT
+BEGIN:VEVENT
+UID:casimersen-amondys-45@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:FDA decision due: Amondys 45 (casimersen)\, Sarepta Therapeutics
+DESCRIPTION:For Duchenne muscular dystrophy that skipping exon 45 can tre
+ at\, full approval. "The FDA has assigned a Prescription Drug User Fee Ac
+ t (PDUFA) target action data of February 28\, 2027." https://www.biospace
+ .com/press-releases/sarepta-announces-fda-acceptance-of-sndas-for-amondys
+ -45-and-vyondys-53
+URL:https://newscience.ac/pdufa-calendar/casimersen-amondys-45
+END:VEVENT
+BEGIN:VEVENT
+UID:golodirsen-vyondys-53@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:FDA decision due: Vyondys 53 (golodirsen)\, Sarepta Therapeutics
+DESCRIPTION:For Duchenne muscular dystrophy that skipping exon 53 can tre
+ at\, full approval. "The FDA has assigned a Prescription Drug User Fee Ac
+ t (PDUFA) target action data of February 28\, 2027." https://www.biospace
+ .com/press-releases/sarepta-announces-fda-acceptance-of-sndas-for-amondys
+ -45-and-vyondys-53
+URL:https://newscience.ac/pdufa-calendar/golodirsen-vyondys-53
+END:VEVENT
+BEGIN:VEVENT
+UID:povetacicept@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:FDA decision due: povetacicept\, Vertex Pharmaceuticals
+DESCRIPTION:For IgA nephropathy\, a kidney disease. "the revised target a
+ ction date for the FDA decision is no later than February 28\, 2027." htt
+ ps://www.biospace.com/press-releases/vertex-announces-extension-of-pdufa-
+ target-action-date-by-up-to-three-months-as-fda-completes-review-of-the-b
+ iologics-license-application-for-povetacicept-in-iga-nephropathy
+URL:https://newscience.ac/pdufa-calendar/povetacicept
+END:VEVENT
+BEGIN:VEVENT
+UID:qtorin-rapamycin@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:FDA decision due: Qtorin (rapamycin)\, Palvella Therapeutics
+DESCRIPTION:For microcystic lymphatic malformations\, a rare disease of t
+ he lymph vessels in the skin. "The FDA has assigned a Prescription Drug U
+ ser Fee Act (PDUFA) target action date of February 28\, 2027." https://ww
+ w.biospace.com/press-releases/palvella-announces-fda-acceptance-and-prior
+ ity-review-of-qtorin-rapamycin-nda-february-28-2027-pdufa-target-action-d
+ ate-set
+URL:https://newscience.ac/pdufa-calendar/qtorin-rapamycin
+END:VEVENT
+BEGIN:VEVENT
+UID:vosoritide-voxzogo@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:FDA decision due: Voxzogo (vosoritide)\, BioMarin Pharmaceutical
+DESCRIPTION:For achondroplasia in children\, full approval. "The FDA has 
+ set a Prescription Drug User Fee Act (PDUFA) target action date of Feb. 2
+ 8\, 2027." https://www.biospace.com/press-releases/u-s-food-and-drug-admi
+ nistration-accepts-biomarins-supplemental-new-drug-application-for-full-a
+ pproval-of-voxzogo-vosoritide-for-children-with-achondroplasia
+URL:https://newscience.ac/pdufa-calendar/vosoritide-voxzogo
+END:VEVENT
+BEGIN:VEVENT
+UID:zanzalintinib@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:FDA decision due: zanzalintinib\, Exelixis
+DESCRIPTION:For colorectal cancer that has spread\, after earlier treatme
+ nt. "The updated PDUFA target action date is March 3\, 2027." https://www
+ .biospace.com/press-releases/exelixis-announces-third-quarter-2026-financ
+ ial-results-and-provides-corporate-update
+URL:https://newscience.ac/pdufa-calendar/zanzalintinib
+END:VEVENT
+BEGIN:VEVENT
+UID:lonvo-z-ntla-2002@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:FDA decision due: lonvoguran ziclumeran\, Intellia Therapeutics
+DESCRIPTION:For hereditary angioedema (HAE)\, a rare swelling disease. "U
+ .S. Food and Drug Administration (FDA) accepted the Biologics License App
+ lication (BLA) for lonvo-z and granted the BLA Priority Review with a Pre
+ scription Drug User Fee Act (PDUFA) target action date of March 10\, 2027
+ ." https://finviz.com/news/416921/intellia-therapeutics-announces-third-q
+ uarter-2026-financial-results-and-business-updates
+URL:https://newscience.ac/pdufa-calendar/lonvo-z-ntla-2002
+END:VEVENT
+BEGIN:VEVENT
+UID:dibutepinephrine-anaphylm@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270317
+SUMMARY:FDA decision due: Anaphylm (dibutepinephrine)\, Aquestive Therape
+ utics
+DESCRIPTION:For severe allergic reactions\, including anaphylaxis. "U.S. 
+ Food and Drug Administration (FDA) has acknowledged its resubmission of t
+ he New Drug Application (NDA) for Anaphylm™ (dibutepinephrine) sublingu
+ al film for the treatment of Type I allergic reactions\, including anaphy
+ laxis\, as complete and has assigned a Prescription Drug User Fee Act (PD
+ UFA) goal date of March 16\, 2027\, in keeping with the FDA’s classific
+ ation of the resubmission as a Class 2 response." https://finviz.com/news
+ /402852/aquestive-therapeutics-announces-fda-acceptance-of-anaphylm-nda-r
+ esubmission-and-pdufa-goal-date-of-march-16-2027
+URL:https://newscience.ac/pdufa-calendar/dibutepinephrine-anaphylm
+END:VEVENT
+BEGIN:VEVENT
+UID:relacorilant@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:FDA decision due: relacorilant\, Corcept Therapeutics
+DESCRIPTION:For hypercortisolism (Cushing's syndrome). "U.S. Food and Dru
+ g Administration (FDA) has extended the Prescription Drug User Fee Act (P
+ DUFA) target action date for Corcept’s New Drug Application (NDA) for r
+ elacorilant to treat patients with hypercortisolism by 90 days\, to March
+  17\, 2027." https://finviz.com/news/432705/corcept-receives-extension-of
+ -fda-review-period-for-its-new-drug-application-for-relacorilant-to-treat
+ -patients-with-hypercortisolism
+URL:https://newscience.ac/pdufa-calendar/relacorilant
+END:VEVENT
+BEGIN:VEVENT
+UID:clesrovimab-enflonsia@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+SUMMARY:FDA decision due: Enflonsia (clesrovimab)\, Merck
+DESCRIPTION:For RSV lower respiratory disease in children under 2 at high
+ er risk\, second season. "The FDA has set a Prescription Drug User Fee Ac
+ t (PDUFA)\, or target action\, date of March 22\, 2027." https://www.merc
+ k.com/news/u-s-fda-accepts-sbla-for-enflonsia-clesrovimab-cfor-to-update-
+ its-respiratory-syncytial-virus-rsv-lower-respiratory-tract-disease-indic
+ ation-to-include-children-under-two-years-at-increa/
+URL:https://newscience.ac/pdufa-calendar/clesrovimab-enflonsia
+END:VEVENT
+BEGIN:VEVENT
+UID:biktarvy-children@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:FDA decision due: Biktarvy (bictegravir\, emtricitabine and tenof
+ ovir alafenamide)\, Gilead Sciences
+DESCRIPTION:For HIV in infants and children from 4 weeks of age weighing 
+ at least 3 kg. "The FDA has assigned a PDUFA action date of March 25\, 20
+ 27\, for both applications." https://www.gilead.com/news/news-details/202
+ 6/u-s--fda-grants-priority-review-to-gileads-biktarvy-applications-for-in
+ fants-and-children-living-with-hiv-including-a-new-tablet-for-oral-suspen
+ sion-formulation
+URL:https://newscience.ac/pdufa-calendar/biktarvy-children
+END:VEVENT
+BEGIN:VEVENT
+UID:biktarvy-oral-suspension@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:FDA decision due: Biktarvy tablet for oral suspension (bictegravi
+ r\, emtricitabine and tenofovir alafenamide)\, Gilead Sciences
+DESCRIPTION:For HIV in infants and children who cannot yet swallow a tabl
+ et. "The FDA has assigned a PDUFA action date of March 25\, 2027\, for bo
+ th applications." https://www.gilead.com/news/news-details/2026/u-s--fda-
+ grants-priority-review-to-gileads-biktarvy-applications-for-infants-and-c
+ hildren-living-with-hiv-including-a-new-tablet-for-oral-suspension-formul
+ ation
+URL:https://newscience.ac/pdufa-calendar/biktarvy-oral-suspension
+END:VEVENT
+BEGIN:VEVENT
+UID:oxylanthanum-carbonate@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:FDA decision due: oxylanthanum carbonate\, Unicycive Therapeutics
+DESCRIPTION:For high phosphate levels in adults on dialysis. "The FDA has
+  deemed the OLC resubmission a Class II with a six-month review period fr
+ om the resubmission date\, and set a Prescription Drug User Fee Act (PDUF
+ A) target action date of March 25\, 2027." https://finviz.com/news/405124
+ /unicycive-therapeutics-announces-fda-acceptance-of-oxylanthanum-carbonat
+ e-new-drug-application-resubmission-and-pdufa-date-of-march-25-2027
+URL:https://newscience.ac/pdufa-calendar/oxylanthanum-carbonate
+END:VEVENT
+BEGIN:VEVENT
+UID:libervant-diazepam-ages-6-to-11@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+SUMMARY:FDA decision due: Libervant (diazepam)\, Eton Pharmaceuticals
+DESCRIPTION:For clusters of epileptic seizures in children aged 6 to 11. 
+ "The NDA has a Prescription Drug User Fee Act (PDUFA) target action date 
+ of March 29\, 2027." https://finviz.com/news/402229/eton-pharmaceuticals-
+ and-aquestive-therapeutics-announce-exclusive-us-licensing-agreement-for-
+ libervant-diazepam-buccal-film
+URL:https://newscience.ac/pdufa-calendar/libervant-diazepam-ages-6-to-11
+END:VEVENT
+BEGIN:VEVENT
+UID:tabelecleucel-ebvallo@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:FDA decision due: Ebvallo (tabelecleucel)\, Atara Biotherapeutics
+DESCRIPTION:For a lymphoma caused by Epstein-Barr virus after a transplan
+ t (EBV-positive PTLD). "The BLA has a Class 2 Resubmission Prescription D
+ rug User Fee Act (PDUFA) target action date of March 31\, 2027." https://
+ www.webull.com/news/15746510792565760
+URL:https://newscience.ac/pdufa-calendar/tabelecleucel-ebvallo
+END:VEVENT
+BEGIN:VEVENT
+UID:pitolisant-gr@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:FDA decision due: pitolisant GR\, Harmony Biosciences
+DESCRIPTION:For narcolepsy. "Pitolisant GR NDA Under FDA Review\, PDUFA D
+ ate April 1\, 2027" https://finviz.com/news/415299/harmony-biosciences-re
+ ports-q3-financial-results-on-track-to-achieve-more-than-1-billion-wakix-
+ net-revenue-and-announces-strong-multiple-ascending-dose-data-for-its-ore
+ xin-agonist-bp-205-supporting-potential-best-in-class-profile
+URL:https://newscience.ac/pdufa-calendar/pitolisant-gr
+END:VEVENT
+BEGIN:VEVENT
+UID:ozekibart@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:FDA decision due: ozekibart\, Inhibrx Biosciences
+DESCRIPTION:For conventional chondrosarcoma\, a bone cancer\, that has sp
+ read or cannot be removed. "The FDA has not identified any filing review 
+ issues at this time and has assigned a Prescription Drug User Fee Act (PD
+ UFA) goal date of April 14\, 2027." https://www.prnewswire.com/news-relea
+ ses/inhibrx-announces-us-fda-acceptance-of-bla-for-ozekibart-in-patients-
+ with-conventional-chondrosarcoma-302800101.html
+URL:https://newscience.ac/pdufa-calendar/ozekibart
+END:VEVENT
+BEGIN:VEVENT
+UID:cannabidiol-capsule-epidiolex@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270417
+SUMMARY:FDA decision due: cannabidiol capsule\, Jazz Pharmaceuticals
+DESCRIPTION:For the seizures Epidiolex is already approved for. "The PDUF
+ A target action date for our New Drug Application (NDA) for the oral cann
+ abidiol capsule formulation is April 16\, 2027." https://www.prnewswire.c
+ om/news-releases/jazz-pharmaceuticals-announces-third-quarter-2026-financ
+ ial-results-302926814.html
+URL:https://newscience.ac/pdufa-calendar/cannabidiol-capsule-epidiolex
+END:VEVENT
+BEGIN:VEVENT
+UID:deucrictibant@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270424
+SUMMARY:FDA decision due: deucrictibant\, Pharvaris
+DESCRIPTION:For attacks of hereditary angioedema\, a rare swelling diseas
+ e. "The FDA has set a Prescription Drug User Fee Act (PDUFA) target actio
+ n date of April 23\, 2027." https://finviz.com/news/365887/pharvaris-anno
+ unces-fda-acceptance-of-new-drug-application-for-deucrictibant-ir-for-on-
+ demand-treatment-of-hereditary-angioedema-attacks
+URL:https://newscience.ac/pdufa-calendar/deucrictibant
+END:VEVENT
+BEGIN:VEVENT
+UID:renu-azimplacel@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:FDA decision due: ReNu (azimplacel)\, Organogenesis
+DESCRIPTION:For pain from knee osteoarthritis. "The FDA has set a Prescri
+ ption Drug User Fee Act (PDUFA) target action date of April 24\, 2027." h
+ ttps://finviz.com/news/366066/organogenesis-announces-fda-acceptance-of-b
+ iologics-license-application-for-renu-for-the-management-of-symptomatic-k
+ nee-osteoarthritis
+URL:https://newscience.ac/pdufa-calendar/renu-azimplacel
+END:VEVENT
+BEGIN:VEVENT
+UID:varegacestat@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270429
+SUMMARY:FDA decision due: varegacestat\, Immunome
+DESCRIPTION:For desmoid tumors in adults. "The FDA assigned a Prescriptio
+ n Drug User Fee Act (PDUFA) target action date of April 28\, 2027." https
+ ://www.biospace.com/press-releases/immunome-announces-u-s-fda-acceptance-
+ of-new-drug-application-for-varegacestat-for-the-treatment-of-adults-with
+ -desmoid-tumors
+URL:https://newscience.ac/pdufa-calendar/varegacestat
+END:VEVENT
+BEGIN:VEVENT
+UID:amt-130@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:FDA decision due: AMT-130\, uniQure
+DESCRIPTION:For Huntington's disease. "The BLA was granted Priority Revie
+ w with a Prescription Drug User Fee Act (PDUFA) target action date of May
+  1\, 2027." https://www.biospace.com/press-releases/uniqure-announces-thi
+ rd-quarter-2026-financial-results-and-provides-company-update
+URL:https://newscience.ac/pdufa-calendar/amt-130
+END:VEVENT
+BEGIN:VEVENT
+UID:axs-12-reboxetine@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:FDA decision due: AXS-12 (reboxetine)\, Axsome Therapeutics
+DESCRIPTION:For cataplexy\, sudden muscle weakness\, in narcolepsy. "The 
+ FDA has set a Prescription Drug User Fee Act (PDUFA) target action date o
+ f May 1\, 2027." https://finviz.com/news/368321/axsome-therapeutics-annou
+ nces-fda-acceptance-of-new-drug-application-for-axs-12-for-the-treatment-
+ of-cataplexy-in-narcolepsy
+URL:https://newscience.ac/pdufa-calendar/axs-12-reboxetine
+END:VEVENT
+BEGIN:VEVENT
+UID:plozasiran-redemplo-shtg@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:FDA decision due: Redemplo (plozasiran)\, Arrowhead Pharmaceutica
+ ls
+DESCRIPTION:For severe hypertriglyceridemia\, very high blood fats. "The 
+ FDA has set a target action date under the Prescription Drug User Fee Act
+  (PDUFA) of May 2\, 2027." https://finviz.com/news/435145/arrowhead-pharm
+ aceuticals-announces-us-fda-acceptance-of-plozasiran-supplemental-new-dru
+ g-application-with-priority-review-and-pdufa-goal-date-of-may-2-2027
+URL:https://newscience.ac/pdufa-calendar/plozasiran-redemplo-shtg
+END:VEVENT
+BEGIN:VEVENT
+UID:encaleret@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:FDA decision due: encaleret\, BridgeBio Pharma
+DESCRIPTION:For autosomal dominant hypocalcemia type 1 (ADH1)\, a rare di
+ sorder of low blood calcium. "The FDA accepted the Company’s NDA for en
+ caleret and granted Priority Review\, assigning a PDUFA target action dat
+ e of May 8\, 2027." https://www.biospace.com/press-releases/bridgebio-rep
+ orts-third-quarter-2026-financial-results-and-corporate-updates
+URL:https://newscience.ac/pdufa-calendar/encaleret
+END:VEVENT
+BEGIN:VEVENT
+UID:tinlarebant@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270513
+SUMMARY:FDA decision due: tinlarebant\, Belite Bio
+DESCRIPTION:For Stargardt disease type 1\, an inherited loss of sight. "i
+ t has extended the review period for the New Drug Application (NDA) for t
+ inlarebant for the treatment of Stargardt disease type 1 (STGD1) by three
+  months\, with the extended Prescription Drug User Fee Act (PDUFA) action
+  date being May 12\, 2027" https://www.biospace.com/press-releases/belite
+ -bio-announces-extension-of-fda-review-timeline-for-tinlarebant-nda
+URL:https://newscience.ac/pdufa-calendar/tinlarebant
+END:VEVENT
+BEGIN:VEVENT
+UID:mezigdomide@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270514
+SUMMARY:FDA decision due: mezigdomide\, Bristol Myers Squibb
+DESCRIPTION:For relapsed or refractory multiple myeloma\, with carfilzomi
+ b and dexamethasone. "The U.S. FDA has assigned a target action date of M
+ ay 13\, 2027" https://www.biospace.com/press-releases/u-s-food-and-drug-a
+ dministration-accepts-bristol-myers-squibbs-new-drug-application-for-mezi
+ gdomide-in-patients-with-relapsed-or-refractory-multiple-myeloma
+URL:https://newscience.ac/pdufa-calendar/mezigdomide
+END:VEVENT
+BEGIN:VEVENT
+UID:obexelimab@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270528
+SUMMARY:FDA decision due: obexelimab\, Zenas BioPharma
+DESCRIPTION:For IgG4-related disease (IgG4-RD). "The BLA\, which was acce
+ pted in August\, is under active review by the FDA and has been assigned 
+ a Prescription Drug User Fee Act (PDUFA) target action date of May 27\, 2
+ 027." https://finviz.com/news/416717/zenas-biopharma-reports-third-quarte
+ r-2026-financial-results-and-provides-corporate-update
+URL:https://newscience.ac/pdufa-calendar/obexelimab
+END:VEVENT
+BEGIN:VEVENT
+UID:khindivi-hydrocortisone@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270529
+SUMMARY:FDA decision due: Khindivi (hydrocortisone oral solution)\, Eton 
+ Pharmaceuticals
+DESCRIPTION:For adrenal insufficiency in children under five\, who cannot
+  make enough cortisol. "KHINDIVI label expansion Prior Approval Supplemen
+ t (PAS) accepted for review and assigned May 28\, 2027 PDUFA date." https
+ ://biospace.com/press-releases/eton-pharmaceuticals-reports-third-quarter
+ -2026-financial-results
+URL:https://newscience.ac/pdufa-calendar/khindivi-hydrocortisone
+END:VEVENT
+BEGIN:VEVENT
+UID:darovasertib@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+SUMMARY:FDA decision due: darovasertib\, IDEAYA Biosciences
+DESCRIPTION:For uveal melanoma\, an eye cancer\, that has spread. "The FD
+ A granted priority review and has assigned a Prescription Drug User Fee A
+ ct (PDUFA) target action date of May 30\, 2027." https://www.prnewswire.c
+ om/news-releases/ideaya-biosciences-announces-fda-acceptance-of-new-drug-
+ application-for-darovasertib-in-combination-with-crizotinib-for-patients-
+ with-metastatic-uveal-melanoma-302952133.html
+URL:https://newscience.ac/pdufa-calendar/darovasertib
+END:VEVENT
+BEGIN:VEVENT
+UID:cnm-au8@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270610
+SUMMARY:FDA decision due: CNM-Au8\, Clene
+DESCRIPTION:For amyotrophic lateral sclerosis (ALS). "The FDA granted the
+  application Priority Review and assigned a Prescription Drug User Fee Ac
+ t (PDUFA) target action date of June 9\, 2027." https://finviz.com/news/4
+ 35933/fda-accepts-clenes-new-drug-application-for-cnm-au8-in-als-and-gran
+ ts-priority-review
+URL:https://newscience.ac/pdufa-calendar/cnm-au8
+END:VEVENT
+BEGIN:VEVENT
+UID:ugn-103@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270615
+SUMMARY:FDA decision due: UGN-103\, UroGen Pharma
+DESCRIPTION:For low-grade bladder cancer that came back (intermediate ris
+ k\, not in the muscle). "The FDA is reviewing UroGen's New Drug Applicati
+ on (NDA) for UGN-103 and has assigned a Prescription Drug User Fee Act (P
+ DUFA) target action date of June 14\, 2027." https://finviz.com/news/4284
+ 06/urogen-reports-856-twelve-month-duration-of-response-in-phase-3-utopia
+ -trial-of-ugn-103-for-recurrent-low-grade-intermediate-risk-nmibc
+URL:https://newscience.ac/pdufa-calendar/ugn-103
+END:VEVENT
+BEGIN:VEVENT
+UID:miv-cel-kyv-101@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+SUMMARY:FDA decision due: miv-cel (KYV-101)\, Kyverna Therapeutics
+DESCRIPTION:For stiff person syndrome\, a rare disease of the nervous sys
+ tem. "The FDA has granted the application Priority Review and assigned a 
+ Prescription Drug User Fee Act (PDUFA) target action date of June 15\, 20
+ 27." https://finviz.com/news/433661/kyverna-therapeutics-announces-fda-ac
+ ceptance-and-priority-review-of-bla-for-miv-cel-in-stiff-person-syndrome
+URL:https://newscience.ac/pdufa-calendar/miv-cel-kyv-101
+END:VEVENT
+BEGIN:VEVENT
+UID:sacituzumab-tirumotecan@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+SUMMARY:FDA decision due: sacituzumab tirumotecan\, Merck
+DESCRIPTION:For endometrial cancer after platinum chemotherapy and PD-1 o
+ r PD-L1 treatment. "The FDA has set a Prescription Drug User Fee Act (PDU
+ FA)\, or target action date\, of June 15\, 2027." https://www.merck.com/?
+ p=3703915
+URL:https://newscience.ac/pdufa-calendar/sacituzumab-tirumotecan
+END:VEVENT
+BEGIN:VEVENT
+UID:ralinepag@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270624
+DTEND;VALUE=DATE:20270625
+SUMMARY:FDA decision due: ralinepag\, United Therapeutics
+DESCRIPTION:For pulmonary arterial hypertension (PAH). "The FDA has set a
+  Prescription Drug User Fee Act target action date of June 24\, 2027." ht
+ tps://ir.unither.com/~/media/Files/U/United-Therapeutics-IR/documents/pre
+ ss-releases/2026/ral-nda-acceptance-press-release.pdf
+URL:https://newscience.ac/pdufa-calendar/ralinepag
+END:VEVENT
+BEGIN:VEVENT
+UID:gedatolisib-revtorpyk-pik3ca@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270625
+DTEND;VALUE=DATE:20270626
+SUMMARY:FDA decision due: Revtorpyk (gedatolisib)\, Celcuity
+DESCRIPTION:For advanced HR-positive\, HER2-negative breast cancer with a
+  PIK3CA mutation. "The FDA assigned a Prescription Drug User Fee Act (“
+ PDUFA”) goal date of June 25\, 2027." https://finviz.com/news/419095/ce
+ lcuity-announces-fda-acceptance-of-snda-for-revtorpyk-gedatolisib-for-hrh
+ er2-pik3ca-mutant-locally-advanced-or-metastatic-breast-cancer
+URL:https://newscience.ac/pdufa-calendar/gedatolisib-revtorpyk-pik3ca
+END:VEVENT
+BEGIN:VEVENT
+UID:intismeran-mrna-4157@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270628
+DTEND;VALUE=DATE:20270629
+SUMMARY:FDA decision due: intismeran autogene\, Merck and Moderna
+DESCRIPTION:For melanoma after surgery\, stage IIB to IV\, together with 
+ Keytruda. "The FDA has set a Prescription Drug User Fee Act (PDUFA)\, or 
+ target action\, date of June 28\, 2027." https://www.merck.com/news/merck
+ -and-moderna-receive-u-s-fda-priority-review-for-intismeran-autogene-plus
+ -keytruda-pembrolizumab-as-adjuvant-therapy-for-completely-resected-stage
+ -iib-iv-melanoma
+URL:https://newscience.ac/pdufa-calendar/intismeran-mrna-4157
+END:VEVENT
+BEGIN:VEVENT
+UID:selinexor-xpovio-myelofibrosis@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270628
+DTEND;VALUE=DATE:20270629
+SUMMARY:FDA decision due: Xpovio (selinexor)\, Karyopharm Therapeutics
+DESCRIPTION:For myelofibrosis\, a bone marrow disease\, in people who hav
+ e not had a JAK inhibitor. "The Prescription Drug User Fee Act (PDUFA) ta
+ rget action date is June 28\, 2027." https://finviz.com/news/423880/karyo
+ pharm-announces-fda-acceptance-of-supplemental-new-drug-application-for-x
+ povio-selinexor-plus-ruxolitinib-for-the-treatment-of-patients-with-myelo
+ fibrosis
+URL:https://newscience.ac/pdufa-calendar/selinexor-xpovio-myelofibrosis
+END:VEVENT
+BEGIN:VEVENT
+UID:bezuclastinib-advanced-sm@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270629
+DTEND;VALUE=DATE:20270630
+SUMMARY:FDA decision due: bezuclastinib\, Cogent Biosciences
+DESCRIPTION:For advanced systemic mastocytosis\, a rare blood disease. "t
+ he U.S. Food and Drug Administration (FDA) has accepted its New Drug Appl
+ ication (NDA) for bezuclastinib in patients with Advanced Systemic Mastoc
+ ytosis (AdvSM) and assigned a Prescription Drug User Fee Act (PDUFA) targ
+ et action date of June 29\, 2027." https://finviz.com/news/392024/cogent-
+ biosciences-announces-fda-acceptance-of-new-drug-application-nda-for-bezu
+ clastinib-in-patients-with-advanced-systemic-mastocytosis-advsm
+URL:https://newscience.ac/pdufa-calendar/bezuclastinib-advanced-sm
+END:VEVENT
+BEGIN:VEVENT
+UID:ublituximab-briumvi-dosing@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270710
+DTEND;VALUE=DATE:20270711
+SUMMARY:FDA decision due: Briumvi (ublituximab)\, TG Therapeutics
+DESCRIPTION:For relapsing multiple sclerosis\, a new schedule with a sing
+ le starting infusion. "We are pleased that the FDA has accepted our suppl
+ emental BLA for the proposed simplified initiation dosing schedule for BR
+ IUMVI\, with a PDUFA target action date of July 10\, 2027." https://finvi
+ z.com/news/426688/tg-therapeutics-announces-fda-acceptance-of-supplementa
+ l-biologics-license-application-for-briumvi-single-dose-initiation-schedu
+ le
+URL:https://newscience.ac/pdufa-calendar/ublituximab-briumvi-dosing
+END:VEVENT
+BEGIN:VEVENT
+UID:pembrolizumab-keytruda-endometrial@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270718
+DTEND;VALUE=DATE:20270719
+SUMMARY:FDA decision due: Keytruda (pembrolizumab)\, Merck
+DESCRIPTION:For dMMR advanced or recurrent endometrial cancer\, first lin
+ e without chemotherapy. "The FDA has set a Prescription Drug User Fee Act
+  (PDUFA)\, or target action\, date of July 18\, 2027." https://finviz.com
+ /news/429549/us-fda-accepts-mercks-sblas-for-review-for-keytruda-pembroli
+ zumab-and-keytruda-qlex-pembrolizumab-and-berahyaluronidase-alfa-pmph-eac
+ h-as-monotherapy-for-certain-patients-with-dmmr-advanced-or-recurrent-end
+ ometrial-cancer
+URL:https://newscience.ac/pdufa-calendar/pembrolizumab-keytruda-endometri
+ al
+END:VEVENT
+BEGIN:VEVENT
+UID:zidesamtinib-jideytro@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270723
+DTEND;VALUE=DATE:20270724
+SUMMARY:FDA decision due: Jideytro (zidesamtinib)\, GSK
+DESCRIPTION:For ROS1-positive non-small cell lung cancer in all adults\, 
+ not only those treated before. "The FDA has assigned 23 July 2027 as the 
+ Prescription Drug User Fee Act (PDUFA) goal date for the sNDA." https://w
+ ww.gsk.com/en-gb/media/press-releases/jideytro-zidesamtinib-accepted-for-
+ review-by-the-us-fda-to-expand-use-to-all-adult-patients-with-advanced-or
+ -metastatic-ros1-positive-non-small-cell-lung-cancer/
+URL:https://newscience.ac/pdufa-calendar/zidesamtinib-jideytro
+END:VEVENT
+BEGIN:VEVENT
+UID:islatravir-and-lenacapavir@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270725
+DTEND;VALUE=DATE:20270726
+SUMMARY:FDA decision due: islatravir and lenacapavir\, Gilead Sciences
+DESCRIPTION:For HIV in adults whose virus is already under control. "The 
+ FDA has assigned a Prescription Drug User Fee Act (PDUFA) action date of 
+ July 25\, 2027." https://www.gilead.com/news/news-details/2026/u-s--fda-a
+ ccepts-and-ema-validates-applications-for-islatravirlenacapavir-a-gilead-
+ and-merck-once-weekly-oral-single-tablet-hiv-treatment-regimen
+URL:https://newscience.ac/pdufa-calendar/islatravir-and-lenacapavir
+END:VEVENT
+BEGIN:VEVENT
+UID:azetukalner@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270917
+DTEND;VALUE=DATE:20270918
+SUMMARY:FDA decision due: azetukalner\, Xenon Pharmaceuticals
+DESCRIPTION:For focal onset seizures in adults. "The FDA assigned a Presc
+ ription Drug User Fee Act (PDUFA) target action date of September 17\, 20
+ 27." https://www.globenewswire.com/news-release/2026/12/01/3413416/33485/
+ en/xenon-announces-fda-acceptance-of-new-drug-application-for-azetukalner
+ -as-a-treatment-for-focal-seizures.html
+URL:https://newscience.ac/pdufa-calendar/azetukalner
+END:VEVENT
+BEGIN:VEVENT
+UID:seralutinib@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270917
+DTEND;VALUE=DATE:20270918
+SUMMARY:FDA decision due: seralutinib\, Gossamer Bio
+DESCRIPTION:For pulmonary arterial hypertension\, high blood pressure in 
+ the lungs. "The FDA has set a Prescription Drug User Fee Act (PDUFA) targ
+ et action date of September 17\, 2027." https://finviz.com/news/428061/go
+ ssamer-bio-announces-fda-filing-acceptance-of-new-drug-application-for-se
+ ralutinib-for-the-treatment-of-pulmonary-arterial-hypertension
+URL:https://newscience.ac/pdufa-calendar/seralutinib
+END:VEVENT
+BEGIN:VEVENT
+UID:viaskin-peanut@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270929
+DTEND;VALUE=DATE:20270930
+SUMMARY:FDA decision due: Viaskin Peanut\, DBV Technologies
+DESCRIPTION:For peanut allergy in children aged 4 to 7. "The FDA assigned
+  a Standard Review with a Prescription Drug User Fee Act (PDUFA) target a
+ ction date of September 29\, 2027." https://www.globenewswire.com/news-re
+ lease/2026/11/30/3411660/0/en/dbv-technologies-announces-fda-acceptance-o
+ f-biologics-license-application-for-the-viaskin-peanut-patch-in-children-
+ aged-4-through-7-years.html
+URL:https://newscience.ac/pdufa-calendar/viaskin-peanut
+END:VEVENT
+BEGIN:VEVENT
+UID:sonelokimab@newscience.ac
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+SUMMARY:FDA decision due: sonelokimab\, MoonLake Immunotherapeutics
+DESCRIPTION:For hidradenitis suppurativa\, a painful skin disease\, moder
+ ate to severe. "FDA has assigned a Prescription Drug User Fee Act (PDUFA)
+  goal date of September 30\, 2027\, in a review of the previously aligned
+  demonstration of Substantial Evidence of Effectiveness and safety\, with
+  no advisory committee planned" https://www.globenewswire.com/news-releas
+ e/2026/12/15/3421481/0/en/moonlake-announces-the-pdufa-goal-date-for-its-
+ biologics-license-application-for-sonelokimab-in-hidradenitis-suppurativa
+ -and-advances-its-u-s-commercial-build-and-a-new-phase-3-tri.html
+URL:https://newscience.ac/pdufa-calendar/sonelokimab
+END:VEVENT
+END:VCALENDAR

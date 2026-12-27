@@ -21,6 +21,18 @@ DESCRIPTION:For autoimmune pulmonary alveolar proteinosis\, a rare diseas
 URL:https://newscience.ac/pdufa-calendar/molgramostim-molbreevi
 END:VEVENT
 BEGIN:VEVENT
+UID:meloxicam-fast-acting@newscience.ac
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:FDA decision due: fast-acting meloxicam (MR-107A-02)\, Viatris
+DESCRIPTION:For moderate to severe acute pain\, such as after surgery. "T
+ he FDA has assigned a PDUFA goal date of Dec. 27\, 2026." https://www.bio
+ space.com/press-releases/u-s-fda-accepts-viatris-new-drug-application-for
+ -fast-acting-meloxicam-for-the-treatment-of-moderate-to-severe-acute-pain
+URL:https://newscience.ac/pdufa-calendar/meloxicam-fast-acting
+END:VEVENT
+BEGIN:VEVENT
 UID:bezuclastinib-nonadvanced-sm@newscience.ac
 DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20261230

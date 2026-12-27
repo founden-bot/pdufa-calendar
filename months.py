@@ -1,7 +1,7 @@
 """Write one release per month: the FDA decisions due, those made and the trial results expected.
 
 Reads the open feeds of NewScience and keeps the releases 2027-01, 2027-02 and so on of this repository as the pages
-of the current month and the three after it. Python 3.9 or newer, no packages.
+of the current month and the six after it. Python 3.9 or newer, no packages.
 
     python months.py                          prints the pages
     GITHUB_TOKEN=... python months.py         writes them (what the daily workflow does)
@@ -90,7 +90,7 @@ def page(month, feed, results):
 def main():
     feed, results = get("/api/v1/fda-decisions"), get("/api/v1/expected-readouts")["expected_results"]
     today = dt.date.today()
-    months = [f"{y}-{m:02d}" for y, m in ((today.year + (today.month - 1 + i) // 12, (today.month - 1 + i) % 12 + 1) for i in range(4))]
+    months = [f"{y}-{m:02d}" for y, m in ((today.year + (today.month - 1 + i) // 12, (today.month - 1 + i) % 12 + 1) for i in range(7))]
     write = "GITHUB_TOKEN" in os.environ
     there = {r["tag_name"]: r for r in github("GET", API + "?per_page=100")} if write else {}
     for month in months:

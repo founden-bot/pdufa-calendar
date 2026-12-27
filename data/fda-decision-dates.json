@@ -2,7 +2,7 @@
  "source": "NewScience",
  "page": "https://newscience.ac/pdufa-calendar",
  "read_on": "2026-12-27",
- "count": 113,
+ "count": 114,
  "decisions": [
   {
    "slug": "dtx401-genglycos",
@@ -23,6 +23,32 @@
    "note": null,
    "nct": "NCT05139316",
    "url": "https://newscience.ac/pdufa-calendar/dtx401-genglycos",
+   "program_url": null
+  },
+  {
+   "slug": "taletrectinib-ibtrozi-label",
+   "company": "Nuvation Bio",
+   "ticker": "NUVB",
+   "drug": "taletrectinib",
+   "brand": "Ibtrozi",
+   "application": "sNDA",
+   "for": "advanced ROS1-positive non-small cell lung cancer, with longer follow-up added to its label",
+   "what_it_is": "pill",
+   "date": "2026-09-16",
+   "review": null,
+   "status": "approved",
+   "quote": "today announced that the U.S. Food and Drug Administration (FDA) has approved a supplemental New Drug Application (sNDA) for IBTROZI ® (taletrectinib), a ROS1 inhibitor approved for the treatment of locally advanced or metastatic ROS1-positive (ROS1+) non-small cell lung cancer (NSCLC).",
+   "source_url": "https://www.biospace.com/press-releases/nuvation-bio-announces-fda-approval-of-supplemental-new-drug-application-for-ibtrozi-taletrectinib-with-updated-duration-of-response-in-tki-naive-advanced-ros1-positive-non-small-cell-lung-cancer",
+   "announced_on": "2026-09-16",
+   "earlier": null,
+   "was_due": {
+    "date": "2027-01-04",
+    "quote": "FDA has assigned a target action date of January 4, 2027",
+    "source_url": "https://www.biospace.com/press-releases/nuvation-bio-announces-fda-acceptance-of-supplemental-new-drug-application-for-ibtrozi-taletrectinib-with-updated-duration-of-response-in-advanced-ros1-positive-non-small-cell-lung-cancer"
+   },
+   "note": null,
+   "nct": "NCT04395677",
+   "url": "https://newscience.ac/pdufa-calendar/taletrectinib-ibtrozi-label",
    "program_url": null
   },
   {
@@ -62,8 +88,13 @@
    "source_url": "https://immunitybio.com/fda-expands-anktiva-approval-for-bcg-unresponsive-non-muscle-invasive-bladder-cancer-to-cover-both-papillary-and-cis-disease/",
    "announced_on": "2026-10-14",
    "earlier": null,
-   "note": "The FDA decided before its goal date of January 6, 2027.",
+   "note": null,
    "nct": "NCT03022825",
+   "was_due": {
+    "date": "2027-01-06",
+    "quote": "The FDA assigned a PDUFA target action date of January 6, 2027.",
+    "source_url": "https://www.biospace.com/press-releases/immunitybio-announces-fda-acceptance-of-supplemental-bla-for-anktiva-plus-bcg-in-bcg-unresponsive-non-muscle-invasive-bladder-cancer-with-papillary-disease-pdufa-date-set-for-january-6-2027"
+   },
    "url": "https://newscience.ac/pdufa-calendar/anktiva-papillary",
    "program_url": "https://newscience.ac/programs/anktiva-il15-superagonist"
   },

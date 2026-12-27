@@ -82,7 +82,7 @@ def page(month, feed, results):
                 "[who speaks when](https://github.com/founden-bot/jpm-healthcare-conference-2027), by day."]
     here = f"{SITE}/pdufa-calendar/{label.lower().replace(' ', '-')}"
     out += ["", f"The same month with each company's own sentence, and a free weekly email of what moved: [{here[8:]}]({here}). "
-            f"To see only your own companies, [paste your tickers]({SITE}/biotech-watchlist).", "",
+            f"To see only your own companies, [paste your tickers]({SITE}/biotech-watchlist). [Researcher Pro]({SITE}/pricing) gives every list whole as a file and an email the same day an FDA or trial date moves: free for 21 days without a card, then $49 a month.", "",
             "Refreshed every morning. Data: CC BY 4.0. This is not investment advice."]
     return f"PDUFA dates {label}: {n} FDA decision{'s' if n != 1 else ''} due, and biotech catalysts", "\n".join(out)
 

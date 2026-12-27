@@ -240,7 +240,8 @@ df = pd.read_parquet("https://raw.githubusercontent.com/founden-bot/pdufa-calend
 print(len(df), df.columns.tolist())
 ```
 
-- **Full 6-Table Q1 2027 Biotech Parquet + CSV Bundle (Zenodo DOI):** https://doi.org/10.5281/zenodo.25669826
+- [Six clinical datasets, CSV and Parquet](https://doi.org/10.5281/zenodo.25677475) (version 1.1.0, with corrected event titles and company identifiers)
+- [JPM meeting planner for Excel and the browser](https://github.com/founden-bot/jpm-healthcare-conference-2027#plan-coverage-by-company) to divide talks among colleagues and prepare questions from upcoming filings and trial results
 - **J.P. Morgan Healthcare Conference 2027 Schedule (98 presenting companies, Jan 11 to 14, 2027):** https://newscience.ac/jpm-healthcare-conference-2027?utm_source=github&utm_medium=readme&utm_campaign=pdufa-calendar
 - **Biotech Catalyst Calendar 2027 (218 companies, 399 events):** https://newscience.ac/biotech-catalyst-calendar?utm_source=github&utm_medium=readme&utm_campaign=pdufa-calendar
 - **Weekly Primary-Source Biotech Briefing (Substack):** https://newscienceac.substack.com

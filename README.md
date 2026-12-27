@@ -6,6 +6,8 @@ The days on which the FDA has said it will decide on a drug, each with the sente
 - **JSON:** [`data/fda-decision-dates.json`](data/fda-decision-dates.json), or live at `https://newscience.ac/api/v1/fda-decisions`
 - **Calendar app:** subscribe to `https://newscience.ac/api/v1/fda-decisions.ics`
 - **On the web:** [newscience.ac/pdufa-calendar](https://newscience.ac/pdufa-calendar), where you can follow one drug by email
+- **Only your own companies:** [paste your tickers](https://newscience.ac/biotech-watchlist) and see what each has coming, free and without an account, or [put them in Google Sheets, Excel or your calendar](https://newscience.ac/blog/biotech-stock-watchlist-google-sheets) with one formula
+- **An email the same day a date moves or a decision comes:** [Researcher Pro](https://newscience.ac/pricing), free for 21 days without a card, then $49 a month
 - **AI agents:** an MCP server with this one tool, no key needed: `https://newscience.ac/api/mcp/fda-dates`
 - **To cite it:** [doi.org/10.5281/zenodo.25679099](https://doi.org/10.5281/zenodo.25679099)
 - **Why the FDA refused a drug:** [founden-bot/fda-complete-response-letters](https://github.com/founden-bot/fda-complete-response-letters), its letters by drug and reason

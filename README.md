@@ -7,7 +7,7 @@ The days on which the FDA has said it will decide on a drug, each with the sente
 - **Calendar app:** subscribe to `https://newscience.ac/api/v1/fda-decisions.ics`
 - **On the web:** [newscience.ac/pdufa-calendar](https://newscience.ac/pdufa-calendar), where you can follow one drug by email
 - **AI agents:** an MCP server with this one tool, no key needed: `https://newscience.ac/api/mcp/fda-dates`
-- **To cite it:** [doi.org/10.5281/zenodo.25663673](https://doi.org/10.5281/zenodo.25663673)
+- **To cite it:** [doi.org/10.5281/zenodo.25679099](https://doi.org/10.5281/zenodo.25679099)
 - **Why the FDA refused a drug:** [founden-bot/fda-complete-response-letters](https://github.com/founden-bot/fda-complete-response-letters), its letters by drug and reason
 
 <!-- dates:start -->
@@ -221,7 +221,7 @@ The list is [CC BY 4.0](LICENSE): use it for anything and name NewScience (https
 
 - **Announced Clinical Trial Readouts (306 results, 169 drugs):** [newscience.ac/outcomes](https://newscience.ac/outcomes?utm_source=github&utm_medium=repo) | [GitHub](https://github.com/founden-bot/clinical-trial-readouts) | [Zenodo DOI 10.5281/zenodo.25668741](https://doi.org/10.5281/zenodo.25668741)
 - **AI-Designed Drugs Primary-Source Attribution (38 of 141 AI-designed):** [newscience.ac/ai-designed-drugs](https://newscience.ac/ai-designed-drugs?utm_source=github&utm_medium=repo) | [GitHub](https://github.com/founden-bot/ai-designed-drugs-clinical-evidence)
-- **FDA PDUFA Decision Calendar (82 waiting, 26 decided):** [newscience.ac/pdufa-calendar](https://newscience.ac/pdufa-calendar?utm_source=github&utm_medium=repo) | [GitHub](https://github.com/founden-bot/pdufa-calendar)
+- **FDA PDUFA Decision Calendar (when the FDA decides on each drug, with the company's own sentence):** [newscience.ac/pdufa-calendar](https://newscience.ac/pdufa-calendar?utm_source=github&utm_medium=repo) | [GitHub](https://github.com/founden-bot/pdufa-calendar)
 - **FDA Complete Response Letters (339 applications, 454 letters):** [newscience.ac/complete-response-letters](https://newscience.ac/complete-response-letters?utm_source=github&utm_medium=repo) | [GitHub](https://github.com/founden-bot/fda-complete-response-letters)
 - **After the Paper (what happened after landmark drug and AI-bio papers):** [newscience.ac/after-the-paper](https://newscience.ac/after-the-paper?utm_source=github&utm_medium=repo)
 - **Free weekly email alerts (up to 5 drugs or FDA dates):** click **Follow by email** on any page. For same-day alerts, full 8-dataset CSV/JSON downloads, sourced dossiers on all 731 drugs, and API keys/webhooks, see [Researcher Pro ($49/mo) and Institutional Feed ($299/mo)](https://newscience.ac/pricing?utm_source=github&utm_medium=repo).
@@ -240,9 +240,10 @@ df = pd.read_parquet("https://raw.githubusercontent.com/founden-bot/pdufa-calend
 print(len(df), df.columns.tolist())
 ```
 
-- [Six clinical datasets, CSV and Parquet](https://doi.org/10.5281/zenodo.25677475) (version 1.1.0, with corrected event titles and company identifiers)
+- **Look up one drug, company, ticker or trial:** `https://newscience.ac/verify/<name>`, for example [SRPT](https://newscience.ac/verify/SRPT?utm_source=github&utm_medium=readme&utm_campaign=lookup) or [imlifidase](https://newscience.ac/verify/imlifidase?utm_source=github&utm_medium=readme&utm_campaign=lookup). As JSON: `https://newscience.ac/api/v1/verify-trial?q=SRPT`. No key.
+- [Six clinical datasets, CSV and Parquet](https://doi.org/10.5281/zenodo.25679262) (version 1.1.1, with corrected FDA dates)
 - [JPM meeting planner for Excel and the browser](https://github.com/founden-bot/jpm-healthcare-conference-2027#plan-coverage-by-company) to divide talks among colleagues and prepare questions from upcoming filings and trial results
 - **J.P. Morgan Healthcare Conference 2027 Schedule (98 presenting companies, Jan 11 to 14, 2027):** https://newscience.ac/jpm-healthcare-conference-2027?utm_source=github&utm_medium=readme&utm_campaign=pdufa-calendar
-- **Biotech Catalyst Calendar 2027 (218 companies, 399 events):** https://newscience.ac/biotech-catalyst-calendar?utm_source=github&utm_medium=readme&utm_campaign=pdufa-calendar
+- **Biotech Catalyst Calendar 2027 (conference talks, expected trial results and FDA dates by company):** https://newscience.ac/biotech-catalyst-calendar?utm_source=github&utm_medium=readme&utm_campaign=pdufa-calendar
 - **Weekly Primary-Source Biotech Briefing (Substack):** https://newscienceac.substack.com
 - **Same-day change alerts, all 731 drug dossiers & API keys:** https://newscience.ac/pricing?utm_source=github&utm_medium=readme&utm_campaign=pdufa-calendar

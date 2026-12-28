@@ -266,3 +266,11 @@ print(len(df), df.columns.tolist())
 - **Biotech Catalyst Calendar 2027 (conference talks, expected trial results and FDA dates by company):** https://newscience.ac/biotech-catalyst-calendar?utm_source=github&utm_medium=readme&utm_campaign=pdufa-calendar
 - **Weekly Primary-Source Biotech Briefing (Substack):** https://newscienceac.substack.com
 - **Same-day change alerts, all 731 drug dossiers & API keys:** https://newscience.ac/pricing?utm_source=github&utm_medium=readme&utm_campaign=pdufa-calendar
+
+## Full biotech event table by stock ticker
+
+Need FDA decisions alongside clinical trial readouts, complete response letters, stopped trials, M&A, licensing deals and cash runway in one flat table keyed by US stock ticker and SEC CIK (559 listed companies, 3,771 dated events)?
+
+- [Biotech event data overview and free 12-company sample](https://newscience.ac/biotech-event-data) · [GitHub starter repo](https://github.com/founden-bot/biotech-event-data)
+- [Compliance & due-diligence answers](https://newscience.ac/biotech-event-data/due-diligence)
+- [Subscribe on AWS Marketplace (Institutional Feed, up to 10 people)](https://aws.amazon.com/marketplace/pp/prodview-rtsgilmsydihm)

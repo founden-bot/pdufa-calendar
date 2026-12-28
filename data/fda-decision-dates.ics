@@ -470,6 +470,19 @@ DESCRIPTION:For narcolepsy. "Pitolisant GR NDA Under FDA Review\, PDUFA D
 URL:https://newscience.ac/pdufa-calendar/pitolisant-gr
 END:VEVENT
 BEGIN:VEVENT
+UID:rivoceranib-camrelizumab@newscience.ac
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270410
+SUMMARY:FDA decision due: rivoceranib\, Elevar Therapeutics
+DESCRIPTION:For liver cancer that cannot be removed or has spread\, as fi
+ rst treatment together with camrelizumab. "The agency assigned a Prescrip
+ tion Drug User Fee Act (PDUFA) target action date of April 9\, 2027." htt
+ ps://www.cancernetwork.com/view/fda-sets-pdufa-date-for-rivoceranib-camre
+ lizumab-resubmission-after-third-crl-in-unresectable-hcc
+URL:https://newscience.ac/pdufa-calendar/rivoceranib-camrelizumab
+END:VEVENT
+BEGIN:VEVENT
 UID:ozekibart@newscience.ac
 DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270414

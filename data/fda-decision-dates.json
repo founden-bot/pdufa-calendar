@@ -2,7 +2,7 @@
  "source": "NewScience",
  "page": "https://newscience.ac/pdufa-calendar",
  "read_on": "2026-12-27",
- "count": 114,
+ "count": 115,
  "decisions": [
   {
    "slug": "dtx401-genglycos",
@@ -1541,6 +1541,27 @@
    "note": null,
    "nct": null,
    "url": "https://newscience.ac/pdufa-calendar/pitolisant-gr",
+   "program_url": null
+  },
+  {
+   "slug": "rivoceranib-camrelizumab",
+   "company": "Elevar Therapeutics",
+   "ticker": null,
+   "drug": "rivoceranib",
+   "brand": null,
+   "application": "NDA",
+   "for": "liver cancer that cannot be removed or has spread, as first treatment together with camrelizumab",
+   "what_it_is": "pill that cuts off a tumor's blood supply",
+   "date": "2027-04-09",
+   "review": null,
+   "status": "waiting",
+   "quote": "The agency assigned a Prescription Drug User Fee Act (PDUFA) target action date of April 9, 2027.",
+   "source_url": "https://www.cancernetwork.com/view/fda-sets-pdufa-date-for-rivoceranib-camrelizumab-resubmission-after-third-crl-in-unresectable-hcc",
+   "announced_on": "2026-11-04",
+   "earlier": null,
+   "note": "The FDA refused it in May 2024, March 2025 and July 2026, the last time over a factory inspection.",
+   "nct": "NCT03764293",
+   "url": "https://newscience.ac/pdufa-calendar/rivoceranib-camrelizumab",
    "program_url": null
   },
   {

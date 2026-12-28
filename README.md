@@ -15,7 +15,7 @@ The days on which the FDA has said it will decide on a drug, each with the sente
 - **Why the FDA refused a drug:** [founden-bot/fda-complete-response-letters](https://github.com/founden-bot/fda-complete-response-letters), its letters by drug and reason
 
 <!-- dates:start -->
-**81 drugs are waiting for an FDA decision.** Announcements last read on Dec 27, 2026.
+**82 drugs are waiting for an FDA decision.** Announcements last read on Dec 27, 2026.
 
 ### November 2026
 
@@ -85,6 +85,7 @@ The days on which the FDA has said it will decide on a drug, each with the sente
 |---|---|---|---|---|
 | April 2027 | [Tyvaso (treprostinil)](https://newscience.ac/pdufa-calendar/treprostinil-tyvaso-ipf) | United Therapeutics (UTHR) | idiopathic pulmonary fibrosis, a disease that scars the lungs | [announcement](https://ir.unither.com/~/media/Files/U/United-Therapeutics-IR/documents/press-releases/2026/tyvaso-ipf-snda-acceptance-press-release.pdf) |
 | Apr 1, 2027 | [pitolisant GR](https://newscience.ac/pdufa-calendar/pitolisant-gr) | Harmony Biosciences (HRMY) | narcolepsy | [announcement](https://finviz.com/news/415299/harmony-biosciences-reports-q3-financial-results-on-track-to-achieve-more-than-1-billion-wakix-net-revenue-and-announces-strong-multiple-ascending-dose-data-for-its-orexin-agonist-bp-205-supporting-potential-best-in-class-profile) |
+| Apr 9, 2027 | [rivoceranib](https://newscience.ac/pdufa-calendar/rivoceranib-camrelizumab) | Elevar Therapeutics | liver cancer that cannot be removed or has spread, as first treatment together with camrelizumab. The FDA refused it in May 2024, March 2025 and July 2026, the last time over a factory inspection. | [announcement](https://www.cancernetwork.com/view/fda-sets-pdufa-date-for-rivoceranib-camrelizumab-resubmission-after-third-crl-in-unresectable-hcc) |
 | Apr 14, 2027 | [ozekibart](https://newscience.ac/pdufa-calendar/ozekibart) | Inhibrx Biosciences (INBX) | conventional chondrosarcoma, a bone cancer, that has spread or cannot be removed | [announcement](https://www.prnewswire.com/news-releases/inhibrx-announces-us-fda-acceptance-of-bla-for-ozekibart-in-patients-with-conventional-chondrosarcoma-302800101.html) |
 | Apr 16, 2027 | [cannabidiol capsule](https://newscience.ac/pdufa-calendar/cannabidiol-capsule-epidiolex) | Jazz Pharmaceuticals (JAZZ) | the seizures Epidiolex is already approved for | [announcement](https://www.prnewswire.com/news-releases/jazz-pharmaceuticals-announces-third-quarter-2026-financial-results-302926814.html) |
 | Apr 22, 2027 | [Idvynso (doravirine and islatravir)](https://newscience.ac/pdufa-calendar/doravirine-islatravir-idvynso) | Merck (MRK) | HIV in adults who were not treated before, and longer results in adults who switch to it | [announcement](https://www.merck.com/news/merck-to-present-new-data-from-its-broad-oral-hiv-portfolio-and-pipeline-at-hiv-glasgow-2026) |

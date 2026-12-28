@@ -4,6 +4,7 @@ The days on which the FDA has said it will decide on a drug, each with the sente
 
 - **Spreadsheet:** [`data/fda-decision-dates.csv`](data/fda-decision-dates.csv)
 - **JSON:** [`data/fda-decision-dates.json`](data/fda-decision-dates.json), or live at `https://newscience.ac/api/v1/fda-decisions`
+- **This week and the next on one page:** [biotech catalysts this week](https://github.com/founden-bot/pdufa-calendar/releases/tag/this-week), with trial results, lock-ups and stock exchange deadlines too
 - **One month on one page:** PDUFA dates in [January 2027](https://github.com/founden-bot/pdufa-calendar/releases/tag/2027-01), [February 2027](https://github.com/founden-bot/pdufa-calendar/releases/tag/2027-02), [March 2027](https://github.com/founden-bot/pdufa-calendar/releases/tag/2027-03), [April 2027](https://github.com/founden-bot/pdufa-calendar/releases/tag/2027-04), [May 2027](https://github.com/founden-bot/pdufa-calendar/releases/tag/2027-05) and [June 2027](https://github.com/founden-bot/pdufa-calendar/releases/tag/2027-06)
 - **Calendar app:** subscribe to `https://newscience.ac/api/v1/fda-decisions.ics`
 - **On the web:** [newscience.ac/pdufa-calendar](https://newscience.ac/pdufa-calendar), where you can follow one drug by email

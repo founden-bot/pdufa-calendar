@@ -766,6 +766,7 @@
    "announced_on": "2026-12-07",
    "earlier": null,
    "note": "The company expects the FDA to set a later date.",
+   "date_moving": true,
    "nct": "NCT05186753",
    "url": "https://newscience.ac/pdufa-calendar/bezuclastinib-nonadvanced-sm",
    "program_url": null

@@ -2,6 +2,7 @@
 
 The days on which the FDA has said it will decide on a drug, each with the sentence in which its company announced the date and a link to that announcement. Open data as CSV, JSON and a calendar file, refreshed from the live list every day.
 
+- **Preparing for JPM Week 2027 (Jan 11-14)?** [Join the free Jan 10 self-guided planning session (1:00 to 1:20 pm PT)](https://luma.com/mf0yqqii) or download the [worksheet, coverage CSV and 4-prompt calendar timer](https://github.com/founden-bot/jpm-healthcare-conference-2027/tree/main/workshop) to divide overlapping talks and check Q1 readout and FDA timing wording.
 - **Spreadsheet:** [`data/fda-decision-dates.csv`](data/fda-decision-dates.csv)
 - **JSON:** [`data/fda-decision-dates.json`](data/fda-decision-dates.json), or live at `https://newscience.ac/api/v1/fda-decisions`
 - **This week and the next on one page:** [biotech catalysts this week](https://github.com/founden-bot/pdufa-calendar/releases/tag/this-week), with trial results, lock-ups and stock exchange deadlines too

@@ -16,7 +16,7 @@ The days on which the FDA has said it will decide on a drug, each with the sente
 - **Why the FDA refused a drug:** [founden-bot/fda-complete-response-letters](https://github.com/founden-bot/fda-complete-response-letters), its letters by drug and reason
 
 <!-- dates:start -->
-**82 drugs are waiting for an FDA decision.** Announcements last read on Dec 28, 2026.
+**83 drugs are waiting for an FDA decision.** Announcements last read on Dec 28, 2026.
 
 ### November 2026
 
@@ -92,6 +92,7 @@ The days on which the FDA has said it will decide on a drug, each with the sente
 | Apr 23, 2027 | [deucrictibant](https://newscience.ac/pdufa-calendar/deucrictibant) | Pharvaris (PHVS) | attacks of hereditary angioedema, a rare swelling disease | [announcement](https://finviz.com/news/365887/pharvaris-announces-fda-acceptance-of-new-drug-application-for-deucrictibant-ir-for-on-demand-treatment-of-hereditary-angioedema-attacks) |
 | Apr 24, 2027 | [ReNu (azimplacel)](https://newscience.ac/pdufa-calendar/renu-azimplacel) | Organogenesis (ORGO) | pain from knee osteoarthritis | [announcement](https://finviz.com/news/366066/organogenesis-announces-fda-acceptance-of-biologics-license-application-for-renu-for-the-management-of-symptomatic-knee-osteoarthritis) |
 | Apr 28, 2027 | [varegacestat](https://newscience.ac/pdufa-calendar/varegacestat) | Immunome (IMNM) | desmoid tumors in adults | [announcement](https://www.biospace.com/press-releases/immunome-announces-u-s-fda-acceptance-of-new-drug-application-for-varegacestat-for-the-treatment-of-adults-with-desmoid-tumors) |
+| Apr 30, 2027 | [bimatoprost grenod](https://newscience.ac/pdufa-calendar/bimatoprost-grenod-k-911) | Kowa | high pressure in the eye, in people with open-angle glaucoma or ocular hypertension | [announcement](https://www.prnewswire.com/news-releases/kowa-pharmaceuticals-america-announces-fda-acceptance-of-new-drug-application-for-k-911-an-investigational-iop-lowering-eye-drop-for-patients-with-open-angle-glaucoma-or-ocular-hypertension-302861949.html) |
 
 ### May 2027
 

@@ -2,7 +2,7 @@
  "source": "NewScience",
  "page": "https://newscience.ac/pdufa-calendar",
  "read_on": "2026-12-28",
- "count": 116,
+ "count": 117,
  "decisions": [
   {
    "slug": "dtx401-genglycos",
@@ -1688,6 +1688,27 @@
    "note": null,
    "nct": "NCT04871282",
    "url": "https://newscience.ac/pdufa-calendar/varegacestat",
+   "program_url": null
+  },
+  {
+   "slug": "bimatoprost-grenod-k-911",
+   "company": "Kowa",
+   "ticker": null,
+   "drug": "bimatoprost grenod",
+   "brand": null,
+   "application": "NDA",
+   "for": "high pressure in the eye, in people with open-angle glaucoma or ocular hypertension",
+   "what_it_is": "eye drop once a day, also known as K-911 or NCX 470",
+   "date": "2027-04-30",
+   "review": null,
+   "status": "waiting",
+   "quote": "The FDA has assigned a Prescription Drug User Fee Act (PDUFA) target action date of April 30, 2027.",
+   "source_url": "https://www.prnewswire.com/news-releases/kowa-pharmaceuticals-america-announces-fda-acceptance-of-new-drug-application-for-k-911-an-investigational-iop-lowering-eye-drop-for-patients-with-open-angle-glaucoma-or-ocular-hypertension-302861949.html",
+   "announced_on": "2026-08-27",
+   "earlier": null,
+   "note": null,
+   "nct": "NCT04445519",
+   "url": "https://newscience.ac/pdufa-calendar/bimatoprost-grenod-k-911",
    "program_url": null
   },
   {

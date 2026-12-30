@@ -550,6 +550,21 @@ DESCRIPTION:For desmoid tumors in adults. "The FDA assigned a Prescriptio
 URL:https://newscience.ac/pdufa-calendar/varegacestat
 END:VEVENT
 BEGIN:VEVENT
+UID:bimatoprost-grenod-k-911@newscience.ac
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:FDA decision due: bimatoprost grenod\, Kowa
+DESCRIPTION:For high pressure in the eye\, in people with open-angle glau
+ coma or ocular hypertension. "The FDA has assigned a Prescription Drug Us
+ er Fee Act (PDUFA) target action date of April 30\, 2027." https://www.pr
+ newswire.com/news-releases/kowa-pharmaceuticals-america-announces-fda-acc
+ eptance-of-new-drug-application-for-k-911-an-investigational-iop-lowering
+ -eye-drop-for-patients-with-open-angle-glaucoma-or-ocular-hypertension-30
+ 2861949.html
+URL:https://newscience.ac/pdufa-calendar/bimatoprost-grenod-k-911
+END:VEVENT
+BEGIN:VEVENT
 UID:amt-130@newscience.ac
 DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20270501

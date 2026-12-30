@@ -16,19 +16,13 @@ The days on which the FDA has said it will decide on a drug, each with the sente
 - **Why the FDA refused a drug:** [founden-bot/fda-complete-response-letters](https://github.com/founden-bot/fda-complete-response-letters), its letters by drug and reason
 
 <!-- dates:start -->
-**83 drugs are waiting for an FDA decision.** Announcements last read on Dec 28, 2026.
+**84 drugs are waiting for an FDA decision.** Announcements last read on Dec 30, 2026.
 
 ### November 2026
 
 | Date | Drug | Company | For | Source |
 |---|---|---|---|---|
 | Nov 22, 2026 | [Molbreevi (molgramostim)](https://newscience.ac/pdufa-calendar/molgramostim-molbreevi) | Savara (SVRA) | autoimmune pulmonary alveolar proteinosis, a rare disease that clogs the lungs. The FDA told Savara it would miss this date and has not named a new one. | [announcement](https://finviz.com/news/425757/savara-informed-that-fda-will-not-take-action-on-the-molgramostim-bla-for-autoimmune-pulmonary-alveolar-proteinosis-autoimmune-pap-by-the-pdufa-date) |
-
-### December 2026
-
-| Date | Drug | Company | For | Source |
-|---|---|---|---|---|
-| Dec 30, 2026 | [Ekitna (bezuclastinib)](https://newscience.ac/pdufa-calendar/bezuclastinib-nonadvanced-sm) | Cogent Biosciences (COGT) | non-advanced systemic mastocytosis, a rare blood disease. The company expects the FDA to set a later date. | [announcement](https://www.biospace.com/press-releases/cogent-biosciences-announces-fda-update-on-ongoing-review-of-bezuclastinib-nda-for-nonadvanced-systemic-mastocytosis-patients) |
 
 ### January 2027
 
@@ -77,6 +71,7 @@ The days on which the FDA has said it will decide on a drug, each with the sente
 | Mar 25, 2027 | [Biktarvy tablet for oral suspension (bictegravir, emtricitabine and tenofovir alafenamide)](https://newscience.ac/pdufa-calendar/biktarvy-oral-suspension) | Gilead Sciences (GILD) | HIV in infants and children who cannot yet swallow a tablet | [announcement](https://www.gilead.com/news/news-details/2026/u-s--fda-grants-priority-review-to-gileads-biktarvy-applications-for-infants-and-children-living-with-hiv-including-a-new-tablet-for-oral-suspension-formulation) |
 | Mar 25, 2027 | [oxylanthanum carbonate](https://newscience.ac/pdufa-calendar/oxylanthanum-carbonate) | Unicycive Therapeutics (UNCY) | high phosphate levels in adults on dialysis | [announcement](https://finviz.com/news/405124/unicycive-therapeutics-announces-fda-acceptance-of-oxylanthanum-carbonate-new-drug-application-resubmission-and-pdufa-date-of-march-25-2027) |
 | Mar 29, 2027 | [Libervant (diazepam)](https://newscience.ac/pdufa-calendar/libervant-diazepam-ages-6-to-11) | Eton Pharmaceuticals (ETON) | clusters of epileptic seizures in children aged 6 to 11 | [announcement](https://finviz.com/news/402229/eton-pharmaceuticals-and-aquestive-therapeutics-announce-exclusive-us-licensing-agreement-for-libervant-diazepam-buccal-film) |
+| Mar 30, 2027 | [Ekitna (bezuclastinib)](https://newscience.ac/pdufa-calendar/bezuclastinib-nonadvanced-sm) | Cogent Biosciences (COGT) | non-advanced systemic mastocytosis, a rare blood disease | [announcement](https://www.sec.gov/Archives/edgar/data/1622229/000119312526514026/d159866d8k.htm) |
 | Mar 31, 2027 | [Ebvallo (tabelecleucel)](https://newscience.ac/pdufa-calendar/tabelecleucel-ebvallo) | Atara Biotherapeutics (ATRA) | a lymphoma caused by Epstein-Barr virus after a transplant (EBV-positive PTLD) | [announcement](https://www.webull.com/news/15746510792565760) |
 
 ### April 2027
@@ -135,6 +130,12 @@ The days on which the FDA has said it will decide on a drug, each with the sente
 | Jul 18, 2027 | [Keytruda (pembrolizumab)](https://newscience.ac/pdufa-calendar/pembrolizumab-keytruda-endometrial) | Merck (MRK) | dMMR advanced or recurrent endometrial cancer, first line without chemotherapy | [announcement](https://finviz.com/news/429549/us-fda-accepts-mercks-sblas-for-review-for-keytruda-pembrolizumab-and-keytruda-qlex-pembrolizumab-and-berahyaluronidase-alfa-pmph-each-as-monotherapy-for-certain-patients-with-dmmr-advanced-or-recurrent-endometrial-cancer) |
 | Jul 23, 2027 | [Jideytro (zidesamtinib)](https://newscience.ac/pdufa-calendar/zidesamtinib-jideytro) | GSK (GSK) | ROS1-positive non-small cell lung cancer in all adults, not only those treated before | [announcement](https://www.gsk.com/en-gb/media/press-releases/jideytro-zidesamtinib-accepted-for-review-by-the-us-fda-to-expand-use-to-all-adult-patients-with-advanced-or-metastatic-ros1-positive-non-small-cell-lung-cancer/) |
 | Jul 25, 2027 | [islatravir and lenacapavir](https://newscience.ac/pdufa-calendar/islatravir-and-lenacapavir) | Gilead Sciences (GILD) | HIV in adults whose virus is already under control | [announcement](https://www.gilead.com/news/news-details/2026/u-s--fda-accepts-and-ema-validates-applications-for-islatravirlenacapavir-a-gilead-and-merck-once-weekly-oral-single-tablet-hiv-treatment-regimen) |
+
+### August 2027
+
+| Date | Drug | Company | For | Source |
+|---|---|---|---|---|
+| Aug 5, 2027 | [Ameluz (aminolevulinic acid)](https://newscience.ac/pdufa-calendar/aminolevulinic-acid-ameluz-ak-body) | Biofrontera (BFRI) | mild-to-moderate actinic keratoses (pre-cancerous skin spots) on the arms, legs, neck and trunk | [announcement](https://www.biospace.com/press-releases/biofrontera-inc-announces-7-0-million-private-placement-financing-with-existing-investors) |
 
 ### September 2027
 

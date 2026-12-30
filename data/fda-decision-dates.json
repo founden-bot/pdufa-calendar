@@ -1,8 +1,8 @@
 {
  "source": "NewScience",
  "page": "https://newscience.ac/pdufa-calendar",
- "read_on": "2026-12-28",
- "count": 117,
+ "read_on": "2026-12-30",
+ "count": 118,
  "decisions": [
   {
    "slug": "dtx401-genglycos",
@@ -750,28 +750,6 @@
    "program_url": null
   },
   {
-   "slug": "bezuclastinib-nonadvanced-sm",
-   "company": "Cogent Biosciences",
-   "ticker": "COGT",
-   "drug": "bezuclastinib",
-   "brand": "Ekitna",
-   "application": "NDA",
-   "for": "non-advanced systemic mastocytosis, a rare blood disease",
-   "what_it_is": "targeted pill (KIT inhibitor)",
-   "date": "2026-12-30",
-   "review": null,
-   "status": "waiting",
-   "quote": "Based on this update, Cogent expects that its Prescription Drug User Fee Act (PDUFA) target action date of December 30, 2026 will be extended.",
-   "source_url": "https://www.biospace.com/press-releases/cogent-biosciences-announces-fda-update-on-ongoing-review-of-bezuclastinib-nda-for-nonadvanced-systemic-mastocytosis-patients",
-   "announced_on": "2026-12-07",
-   "earlier": null,
-   "note": "The company expects the FDA to set a later date.",
-   "date_moving": true,
-   "nct": "NCT05186753",
-   "url": "https://newscience.ac/pdufa-calendar/bezuclastinib-nonadvanced-sm",
-   "program_url": null
-  },
-  {
    "slug": "satralizumab-enspryng-mogad",
    "company": "Roche",
    "ticker": "RHHBY",
@@ -1478,6 +1456,31 @@
    "note": null,
    "nct": null,
    "url": "https://newscience.ac/pdufa-calendar/libervant-diazepam-ages-6-to-11",
+   "program_url": null
+  },
+  {
+   "slug": "bezuclastinib-nonadvanced-sm",
+   "company": "Cogent Biosciences",
+   "ticker": "COGT",
+   "drug": "bezuclastinib",
+   "brand": "Ekitna",
+   "application": "NDA",
+   "for": "non-advanced systemic mastocytosis, a rare blood disease",
+   "what_it_is": "targeted pill (KIT inhibitor)",
+   "date": "2027-03-30",
+   "review": null,
+   "status": "waiting",
+   "quote": "On December 29, 2026, the U.S. Food and Drug Administration (“FDA”) informed Cogent Biosciences, Inc. (“Cogent”) that the Prescription Drug User Fee Act (“PDUFA”) target action date of December 30, 2026 for its New Drug Application (“NDA”) for bezuclastinib in patients with NonAdvanced Systemic Mastocytosis (“NonAdvSM”) has been extended by three months to allow Cogent and the FDA to establish a REMS program. The PDUFA target action date is now March 30, 2027.",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1622229/000119312526514026/d159866d8k.htm",
+   "announced_on": "2026-12-30",
+   "earlier": {
+    "date": "2026-12-30",
+    "quote": "Based on this update, Cogent expects that its Prescription Drug User Fee Act (PDUFA) target action date of December 30, 2026 will be extended.",
+    "source_url": "https://www.biospace.com/press-releases/cogent-biosciences-announces-fda-update-on-ongoing-review-of-bezuclastinib-nda-for-nonadvanced-systemic-mastocytosis-patients"
+   },
+   "note": null,
+   "nct": "NCT05186753",
+   "url": "https://newscience.ac/pdufa-calendar/bezuclastinib-nonadvanced-sm",
    "program_url": null
   },
   {
@@ -2280,6 +2283,27 @@
    "note": null,
    "nct": "NCT06630286",
    "url": "https://newscience.ac/pdufa-calendar/islatravir-and-lenacapavir",
+   "program_url": null
+  },
+  {
+   "slug": "aminolevulinic-acid-ameluz-ak-body",
+   "company": "Biofrontera",
+   "ticker": "BFRI",
+   "drug": "aminolevulinic acid",
+   "brand": "Ameluz",
+   "application": "sNDA",
+   "for": "mild-to-moderate actinic keratoses (pre-cancerous skin spots) on the arms, legs, neck and trunk",
+   "what_it_is": "prescription gel used with red light therapy",
+   "date": "2027-08-05",
+   "review": null,
+   "status": "waiting",
+   "quote": "The Company’s supplemental New Drug Application (sNDA) for mild-to-moderate actinic keratoses (AK) on the extremities, neck and trunk has a PDUFA target action date of August 5, 2027.",
+   "source_url": "https://www.biospace.com/press-releases/biofrontera-inc-announces-7-0-million-private-placement-financing-with-existing-investors",
+   "announced_on": "2026-12-30",
+   "earlier": null,
+   "note": null,
+   "nct": "NCT05662202",
+   "url": "https://newscience.ac/pdufa-calendar/aminolevulinic-acid-ameluz-ak-body",
    "program_url": null
   },
   {

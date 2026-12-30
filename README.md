@@ -276,3 +276,8 @@ Need FDA decisions alongside clinical trial readouts, complete response letters,
 - [Biotech event data overview and free 12-company sample](https://newscience.ac/biotech-event-data) · [GitHub starter repo](https://github.com/founden-bot/biotech-event-data)
 - [Compliance & due-diligence answers](https://newscience.ac/biotech-event-data/due-diligence)
 - [Subscribe on AWS Marketplace (Institutional Feed, up to 10 people)](https://aws.amazon.com/marketplace/pp/prodview-rtsgilmsydihm)
+
+## J.P. Morgan Healthcare Conference 2027 (Jan 11 to 14)
+
+- **34 confirmed JPM 2027 presenters with pending FDA dates, 2027 readouts, or cash runway + 82 specialist biotech 13F fund holdings + 10-slide PDF deck (CC BY 4.0):** [DOI 10.5281/zenodo.25789397](https://doi.org/10.5281/zenodo.25789397) and [founden-bot/jpm-healthcare-conference-2027](https://github.com/founden-bot/jpm-healthcare-conference-2027)
+- **Full JPM 2027 Team Briefing Book ($149 once for the whole firm, PDF + Excel updated daily through Jan 14; free Vertex sample PDF & Biotech Showcase overlap sheet):** https://newscience.ac/jpm-healthcare-conference-2027/briefing-book?utm_source=github&utm_medium=repo&utm_campaign=jpm27_catalysts#team

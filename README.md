@@ -18,7 +18,7 @@ The days on which the FDA has said it will decide on a drug, each with the sente
 - **Why the FDA refused a drug:** [founden-bot/fda-complete-response-letters](https://github.com/founden-bot/fda-complete-response-letters), its letters by drug and reason
 
 <!-- dates:start -->
-**84 drugs are waiting for an FDA decision.** Announcements last read on Dec 30, 2026.
+**84 drugs are waiting for an FDA decision.** Announcements last read on Jan 1, 2027.
 
 ### November 2026
 

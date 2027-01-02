@@ -1,7 +1,7 @@
 {
  "source": "NewScience",
  "page": "https://newscience.ac/pdufa-calendar",
- "read_on": "2026-12-30",
+ "read_on": "2027-01-01",
  "count": 118,
  "decisions": [
   {
@@ -2516,5 +2516,30 @@
    "url": "https://newscience.ac/pdufa-calendar/sonesitatug-vedotin",
    "program_url": null
   }
- ]
+ ],
+ "upgrade_and_verification": {
+  "team_briefing_book": {
+   "price": "$149 one-time",
+   "url": "https://newscience.ac/jpm-healthcare-conference-2027/briefing-book#team",
+   "exclusive_features": [
+    "Multi-tab Excel overlap planner across JPM talks, Biotech Showcase sessions, and 438 side events",
+    "Catalyst risk tiers spreadsheet across 120 upcoming 2027 catalysts (PROSP-CAT-27)",
+    "Live Jan 2 ClinicalTrials.gov v2 presenter registry audit tab (37 verified findings across 26 JPM presenters + 37 tailored 1-on-1 meeting questions)",
+    "Firm-wide sharing with 2 months of live refreshes (no subscription)"
+   ]
+  },
+  "researcher_pro_api": {
+   "price": "$49 a month (21-day free trial, no card required)",
+   "url": "https://newscience.ac/pricing",
+   "docs_url": "https://newscience.ac/biotech-data-api",
+   "includes": "Personal JPM 2027 PDF, API keys (unlocking all 37 JPM registry audit rows + meeting questions), same-day FDA/trial change alerts, full historical PDUFA/CRL CSV & JSON exports"
+  },
+  "blind_clinical_audit": {
+   "duration": "1 minute, no login required",
+   "url": "https://newscience.ac/validation?case=CASE-02",
+   "api_stats_url": "https://newscience.ac/api/validation"
+  },
+  "live_jpm_registry_audit_page": "https://newscience.ac/jpm-healthcare-conference-2027/registry-audit",
+  "live_jpm_registry_audit_api": "https://newscience.ac/api/v1/jpm-registry-audit"
+ }
 }
